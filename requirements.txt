@@ -1,0 +1,23 @@
+# Core dependencies
+numpy>=1.21.0
+opencv-python>=4.5.0
+opencv-contrib-python>=4.5.0
+
+# Deep Learning & YOLO
+torch>=1.9.0
+torchvision>=0.10.0
+ultralytics>=8.0.0
+
+# Data handling
+pandas>=1.3.0
+PyYAML>=5.4.0
+
+# Utilities
+Pillow>=8.0.0
+tqdm>=4.60.0
+matplotlib>=3.3.0
+
+# Optional - for better performance
+# tensorrt  # For TensorRT optimization (NVIDIA GPUs)
+# onnx>=1.10.0  # For ONNX model export
+# onnxruntime>=1.10.0
